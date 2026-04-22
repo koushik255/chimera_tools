@@ -1,0 +1,21 @@
+[project]
+name = "cbz-extract"
+version = "0.1.0"
+description = "Opinionated CBZ extractor that outputs volume_XX folders with flattened sequential pages."
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+build = [
+    "pyinstaller>=6.0",
+]
+
+[project.scripts]
+cbz-extract = "cbz_extract:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+package = true
